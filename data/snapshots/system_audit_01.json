@@ -1,0 +1,16 @@
+{
+  "system_name": "Produktions-Server-01",
+  "audit_timestamp": "2024-05-20T10:00:00Z",
+  "checks": {
+    "password_policy": {
+      "min_length": 8,
+      "complexity_enabled": true
+    },
+    "authentication": {
+      "mfa_status": "disabled"
+    },
+    "ssh_settings": {
+      "permit_root_login": "yes"
+    }
+  }
+}

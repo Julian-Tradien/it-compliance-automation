@@ -1,0 +1,8 @@
+langchain
+langchain-ollama
+python-dotenv  # Für API-Keys
+PyPDF2         # PDF Parsing
+pandas         # Datenhandling
+streamlit      # Frontend/Dashboard
+fpdf           # PDF Report Generierung
+pytest         # Testing
