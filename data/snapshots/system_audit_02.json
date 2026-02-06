@@ -1,0 +1,32 @@
+{
+  "system_name": "Customer-Portal-Prod",
+  "environment": "AWS-Ireland",
+  "components": [
+    {
+      "name": "Admin-User-Group",
+      "auth_method": "Azure AD Sync",
+      "mfa_enabled": true,
+      "idp_integrated": true
+    },
+    {
+      "name": "DB-Service-Account",
+      "auth_method": "Username/Password",
+      "network_context": "VPC-Internal",
+      "certificate_auth": false
+    },
+    {
+      "name": "Postgres-Cluster",
+      "port": 5432,
+      "public_access": false,
+      "encryption": {
+        "type": "AES-256",
+        "key_management": "AWS-Managed-Key"
+      }
+    },
+    {
+      "name": "S3-Audit-Logs",
+      "lifecycle_policy": "365 days",
+      "versioning": "suspended"
+    }
+  ]
+}
